@@ -9,7 +9,7 @@
 Install Biome and the configuration as development dependencies:
 
 ```sh
-npm i -D @biomejs/biome@^2.6.9 @yboyer/config
+npm i -D @biomejs/biome@^2.6.10 @yboyer/config
 ```
 
 ### Configuration
