@@ -30,7 +30,7 @@
     "@types/node": "26.6.12",
     "typescript": "7.1.2",
     "vite-plus": "1.11.1",
-    "tsdown": "0.23.10"
+    "tsdown": "0.23.11"
   },
   "exports": {
     "./biome.json": "./biome.json",
